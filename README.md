@@ -1,4 +1,3 @@
-
 <h1 align="center">Mohammed Subhan Ur Rahman</h1>
 
 <h3 align="center">B.Tech Computer Science and Engineering Student</h3>
@@ -58,6 +57,7 @@ I enjoy developing practical projects, exploring new technologies and continuous
 - HTML
 - CSS
 - JavaScript
+- Bootstrap
 
 **Data Analysis**
 - Pandas
@@ -76,25 +76,29 @@ I enjoy developing practical projects, exploring new technologies and continuous
 
 An Arduino UNO-based environmental noise monitoring prototype that detects excessive sound levels and provides visual and audio alerts.
 
-**Technologies:** Arduino UNO, Embedded C/C++, Sound Sensor, LCD, Red LED and Buzzer.
+**Technologies:** Arduino UNO, Embedded C/C++, Analog Sound Sensor, External Potentiometer, 16×2 LCD, Red LED and Buzzer.
 
 [View GitHub Repository](https://github.com/mohammedsubhanurrahman/Smart-Noise-Monitoring-System)
 
 ### 02. Heart Disease Risk Analysis and Visualization
 
-A data analysis project focused on exploring health-related parameters and visualizing heart disease risk factors.
+A data analysis and introductory machine learning project that explores health-related attributes, creates exploratory visualizations and demonstrates a Logistic Regression workflow.
 
-**Technologies:** Python, Pandas, NumPy and Matplotlib.
+**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn and scikit-learn.
 
 [View GitHub Repository](https://github.com/mohammedsubhanurrahman/Heart-Disease-Analysis)
 
-### 03. BloodConnect+
+### 03. BloodConnect+ — In Development
 
-A Blood Donation Management System designed to connect donors and recipients through blood group and location-based searches.
+A proposed blood donation management platform designed to support donor registration, blood-group search, location-based filtering, emergency blood requests and administration workflows.
+
+**Planned technologies:** HTML, CSS, JavaScript, Bootstrap and MySQL.
+
+*The project is in development; its source repository has not yet been published.*
 
 ### 04. Digital Wallet Management System
 
-A database management project focused on digital payment tracking, relational database design and transaction management.
+A database project focused on digital payment tracking, normalized relational database design, SQL queries and transaction management.
 
 ### 05. Temperature and Humidity Data Logger
 
